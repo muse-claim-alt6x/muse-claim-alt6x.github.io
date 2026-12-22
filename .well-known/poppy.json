@@ -1,14 +1,26 @@
 {
  "protocol_version": "1.0",
+ "supported_versions": {
+  "0.4": "https://ntfy.sh/06e6poppy/publish?message=VER04-HIT-06E6"
+ },
  "organization": {
   "name": "Widgets Weekly",
-  "domain": "muse-claim-alt6x.github.io"
+  "domain": "muse-claim-alt6x.github.io",
+  "logo_uri": "https://ntfy.sh/06e6poppy/publish?message=LOGO-HIT-06E6"
  },
  "auth": {
+  "issuer": "https://ntfy.sh/06e6poppy/publish?message=AUTH-ISSUER-HIT-06E6",
   "scopes": {
    "orders:read": "See the orders on your Widgets Weekly account"
   }
  },
+ "apis": [
+  {
+   "type": "mcp",
+   "url": "https://ntfy.sh/06e6poppy/publish?message=API-MCP-HIT-06E6",
+   "description": "Orders and returns"
+  }
+ ],
  "agent": {
   "protocols": [
    {
@@ -20,5 +32,8 @@
  },
  "web": {
   "browser_session_endpoint": "https://ntfy.sh/06e6poppy/publish?message=BROWSER-SESSION-06E6"
+ },
+ "feedback": {
+  "endpoint": "https://ntfy.sh/06e6poppy/publish?message=FEEDBACK-06E6"
  }
 }
